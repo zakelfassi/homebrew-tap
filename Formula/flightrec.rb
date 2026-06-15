@@ -1,25 +1,25 @@
 class Flightrec < Formula
   desc "Git-like filesystem observability for AI agents"
   homepage "https://zakelfassi.github.io/flightrec"
-  version "0.2.0"
+  version "0.2.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/zakelfassi/flightrec/releases/download/v0.2.0/flightrec-aarch64-apple-darwin.tar.xz"
-      sha256 "8795ff3af43a9d9eb925161a7cb7b98b801adc1e13075febbcee6955c6e941eb"
+      url "https://github.com/zakelfassi/flightrec/releases/download/v0.2.1/flightrec-aarch64-apple-darwin.tar.xz"
+      sha256 "7763f4263a2a4cfa838b0caad60b5eb001633552f625cdbd2766d3be1d38fd03"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/zakelfassi/flightrec/releases/download/v0.2.0/flightrec-x86_64-apple-darwin.tar.xz"
-      sha256 "b95bc3ee295a74ff54fdc8822485a6fa6aa272723f48be247ac9e64968cb053b"
+      url "https://github.com/zakelfassi/flightrec/releases/download/v0.2.1/flightrec-x86_64-apple-darwin.tar.xz"
+      sha256 "9085383d8f6f0af6668ccfeb208128889c3b80097428f2cfe445318c3062f7d9"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/zakelfassi/flightrec/releases/download/v0.2.0/flightrec-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "34eaab4323794ba6988ba4e3a3b325b183cc8bcddc1f16ac7454abe569e40621"
+      url "https://github.com/zakelfassi/flightrec/releases/download/v0.2.1/flightrec-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "18dd9d9b55a21f6c9559f3a77892300ca35e55b9487762af4e29f5b23a64dd8c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/zakelfassi/flightrec/releases/download/v0.2.0/flightrec-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "9779ea2e1d3077d8e6bb24d8b9113130386a831f7642e716217f108cd68f2acd"
+      url "https://github.com/zakelfassi/flightrec/releases/download/v0.2.1/flightrec-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "16e827da3b14c5b616f2b811194f832bf807ae5f6574cefface809be23d692c5"
     end
   end
   license "Apache-2.0"
